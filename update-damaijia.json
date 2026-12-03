@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
-  "zip": "https://raw.githubusercontent.com/qq499797400-cpu/damaijia-updates/main/damaijia-ximao-v1.1.0-client.zip",
-  "note": "洗图猫-大卖家版 1.1.0：采集箱工作台勾选一键洗（英文标题 + 白底棚拍洗图），回写 savePublish 只保存不发布；SKU/价格/配置原样透传，描述只换图片层。"
+  "version": "1.1.2",
+  "zip": "https://raw.githubusercontent.com/qq499797400-cpu/damaijia-updates/main/damaijia-ximao-v1.1.2-client.zip",
+  "note": "大卖家版 1.1.2：新界面（品牌标题栏 + 状态灯 + 开关 chips）、大卖家接口自检（列表/详情/图床/密钥）、内置使用手册与帮助页；隐藏全部妙手专属入口；跑批接入进度条与今日看板。"
 }
