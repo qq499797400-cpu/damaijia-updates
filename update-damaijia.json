@@ -1,5 +1,5 @@
 {
-  "version": "1.1.2",
-  "zip": "https://raw.githubusercontent.com/qq499797400-cpu/damaijia-updates/main/damaijia-ximao-v1.1.2-client.zip",
-  "note": "大卖家版 1.1.2：新界面（品牌标题栏 + 状态灯 + 开关 chips）、大卖家接口自检（列表/详情/图床/密钥）、内置使用手册与帮助页；隐藏全部妙手专属入口；跑批接入进度条与今日看板。"
+  "version": "1.2.0",
+  "zip": "https://raw.githubusercontent.com/qq499797400-cpu/damaijia-updates/main/damaijia-ximao-v1.2.0-client.zip",
+  "note": "大卖家版 1.2.0：详情图/描述图同步替换（同源复用 + 独立图单洗，横幅长图保留原图）、主图自动归一 1000×1000 纯白方图、主图槽位按源图身份回填修复图文错位；界面加「洗详情图」开关。"
 }
